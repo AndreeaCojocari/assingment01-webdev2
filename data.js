@@ -265,9 +265,12 @@ const searchSongs = () => {
   renderSongs(results);
 };
 
-document.querySelector("#searchInput").addEventListener("input", searchSongs);
-document.querySelector("#songForm").addEventListener("submit", addSong);
-document.querySelector(".button").addEventListener("click", loadSongs);
-
-loadSongs();
+// ONLY run if on data.html
+if (document.querySelector("#songForm")) { 
+  document.querySelector("#searchInput").addEventListener("input", searchSongs);
+  document.querySelector("#songForm").addEventListener("submit", addSong);
+  document.querySelector(".button").addEventListener("click", loadSongs);
+  
+  loadSongs();
+}
 

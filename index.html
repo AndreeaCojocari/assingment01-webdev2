@@ -4,13 +4,17 @@
   <meta charset="UTF-8">
   <title>My Listening Log - Home</title>
   <link rel="stylesheet" href="style.css">
+  <link type="text/css" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lightgallery@2.7.1/css/lightgallery-bundle.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/handlebars@4.7.8/dist/handlebars.min.js"></script>
 </head>
 <body>
 <nav class="navbar">
 <a href="index.html" class="active">Home</a>
 <a href="data.html">My Songs</a>
 <a href="about.html">About</a>
+
 </nav>
+<script src="interactivity.js" defer></script>
 
 <main class="home-container">
 <section class="hero">
@@ -32,16 +36,18 @@
 <p>On the <a href="data.html">My Songs</a> page you can add new tracks, search by artist/genre, and delete ones you've moved on from.</p>
   </div>
 
-<div class="feature2-card">
-<img src="images/music.img4.jpg" alt="Headphones">
-<img src="images/music.img5.jpg" alt="Headphones">
-<img src="images/music.img6.jpg" alt="Headphones">
-<img src="images/music.img7.jpg" alt="Headphones">
-<img src="images/music.img8.jpg" alt="Headphones">
-<img src="images/music.img9.jpg" alt="Headphones">
-<img src="images/music.img10.jpg" alt="Headphones">
-<img src="images/music.img11.jpg" alt="Headphones">
-<img src="images/music.img12.jpg" alt="Headphones">
+<section id="gallery">
+
+<div id="lightgallery">
+<a href="images/music.img4.jpg" data-lg-size="600-600"> <img src="images/music.img4.jpg" alt="photo4" class="gallery-item rollover"> </a>
+<a href='images/music.img6.jpg' data-lg-size='600-600'> <img src="images/music.img6.jpg" alt="photo6" class="gallery-item rollover"> </a> 
+<a href='images/music.img7.jpg' data-lg-size='600-600'> <img src="images/music.img7.jpg" alt="photo7" class="gallery-item rollover">🎶 </a>
+<a href='images/music.img8.jpg' data-lg-size='600-600'> <img src="images/music.img8.jpg" alt="photo8" class="gallery-item rollover">🎵 </a>
+<a href='images/music.img9.jpg' data-lg-size='600-600'> <img src="images/music.img9.jpg" alt="photo9" class="gallery-item rollover"> 𝄞</a>
+<a href='images/music.img10.jpg' data-lg-size='600-600'> <img src="images/music.img10.jpg" alt="photo10" class="gallery-item rollover"> 𝄢 </a>
+<a href='images/music.img11.jpg' data-lg-size='600-600'> <img src="images/music.img11.jpg" alt="photo11" class="gallery-item rollover"> 🎼</a>
+<a href='images/music.img12.jpg' data-lg-size='600-600'> <img src="images/music.img12.jpg" alt="photo12" class="gallery-item rollover">🎵 </a>
+ </div>
 <p>pretty photos to scroll through <3 </p> 
  </section>
 
@@ -51,7 +57,23 @@
 </section>
   </main>
 
+<section class="about-card comments-section">
+  <h2>Leave a Comment</h2>
+  <form id="commentForm" class="add-form">
+    <input type="text" id="commentName" placeholder="Your name" required maxlength="40">
+    <input type="text" id="commentMessage" placeholder="Your message..." required maxlength="300">
+    <button type="submit">Post Comment</button>
+  </form>
+
+  <h2 style="margin-top: 1.5rem;">Comments</h2>
+  <div id="commentsList" class="comments-list">
+
+  </div>
+</section>
+
   <footer><p>&copy; 2026 Andreea Cojocari's Listening Log </p></footer>
+ <script src="https://cdn.jsdelivr.net/npm/lightgallery@2.7.1/lightgallery.min.js"></script>
   <script src="home.js"></script>
+  <script src="comments.js"></script>
 </body>
 </html>
